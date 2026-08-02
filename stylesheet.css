@@ -1,0 +1,42 @@
+/* I used AI in this part to learn how to add the colors and styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+#main-header {
+    padding: 40px;
+    text-align: center;
+    background-color: #333;
+    color: white;
+}
+
+.content-section {
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 24px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+}
+
+a {
+    color: #0056b3;
+}
+
+a:hover {
+    color: #8a2be2;
+}
+
+img {
+    display: block;
+    max-width: 300px;
+    width: 100%;
+    margin: 20px auto;
+    border-radius: 8px;
+}

@@ -1,4 +1,10 @@
 /* I used AI in this part to learn how to add the colors and styling */
+/* I learned: */
+/* Tag selector: styles all elements of that HTML tag */
+/* Class (.): use when the same style will be reused on multiple elements. */
+/* ID (#): use for a unique element that appears only once on the page. */
+/* Pseudo-class (:hover): styles an element in a specific state. */
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
